@@ -1,38 +1,38 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Tags on Edwin&#39;s Blog</title>
-    <link>https://www.edur.me/tags/</link>
-    <description>Recent content in Tags on Edwin&#39;s Blog</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Sun, 26 Apr 2015 00:00:00 +0000</lastBuildDate><atom:link href="https://www.edur.me/tags/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Development</title>
-      <link>https://www.edur.me/tags/development/</link>
-      <pubDate>Sun, 26 Apr 2015 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.edur.me/tags/development/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Devops</title>
-      <link>https://www.edur.me/tags/devops/</link>
-      <pubDate>Sun, 26 Apr 2015 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.edur.me/tags/devops/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Docker</title>
-      <link>https://www.edur.me/tags/docker/</link>
-      <pubDate>Sun, 26 Apr 2015 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.edur.me/tags/docker/</guid>
-      <description></description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>Tags on Edwin&#39;s Blog</title>
+		<link>https://www.edur.me/tags/</link>
+		<description>Recent content in Tags on Edwin&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 24 Feb 2019 12:31:54 -0700</lastBuildDate>
+		
+			<atom:link href="https://www.edur.me/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Development</title>
+				<link>https://www.edur.me/tags/development/</link>
+				<pubDate>Sun, 26 Apr 2015 00:00:00 +0000</pubDate>
+				<guid>https://www.edur.me/tags/development/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Devops</title>
+				<link>https://www.edur.me/tags/devops/</link>
+				<pubDate>Sun, 26 Apr 2015 00:00:00 +0000</pubDate>
+				<guid>https://www.edur.me/tags/devops/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Docker</title>
+				<link>https://www.edur.me/tags/docker/</link>
+				<pubDate>Sun, 26 Apr 2015 00:00:00 +0000</pubDate>
+				<guid>https://www.edur.me/tags/docker/</guid>
+				<description></description>
+			</item>
+	</channel>
 </rss>
